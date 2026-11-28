@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" width="148" height="36" fill="none">
+  <rect x="1" y="1" width="146" height="34" rx="17" fill="#19152E" stroke="#4C3B8A" stroke-width="1.2"/>
+  <g transform="translate(15, 10)">
+    <circle cx="8" cy="8" r="6.8" stroke="#A78BFA" stroke-width="1.4"/><ellipse cx="8" cy="8" rx="3.2" ry="6.8" stroke="#A78BFA" stroke-width="1.2"/><line x1="1.5" y1="8" x2="14.5" y2="8" stroke="#A78BFA" stroke-width="1.2"/>
+  </g>
+  <text x="38" y="22.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.1">jxie.online</text>
+  <text x="126" y="22.5" fill="#A78BFA" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">↗</text>
+</svg>

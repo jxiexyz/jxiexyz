@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 36" width="144" height="36" fill="none">
+  <rect x="1" y="1" width="142" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <g transform="translate(15, 10)">
+    <path d="M2.2 2.2 L6.9 8.4 L2.0 13.8 H3.6 L7.7 9.3 L11.1 13.8 H14.2 L9.2 7.2 L13.7 2.2 H12.1 L8.4 6.3 L5.3 2.2 Z" fill="#0F172A"/>
+  </g>
+  <text x="38" y="22.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.1">@chiquast</text>
+  <text x="122" y="22.5" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">↗</text>
+</svg>

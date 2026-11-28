@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 216" width="588" height="216" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="588" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="92%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="586" height="214" rx="16" fill="url(#cardGrad)" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="1" y="1" width="586" height="214" rx="16" fill="url(#cornerGlow)"/>
+  <line x1="22" y1="1.5" x2="180" y2="1.5" stroke="#E11D48" stroke-width="1.6" stroke-opacity="0.65"/>
+
+  <!-- Eyebrow -->
+  <circle cx="33" cy="35" r="3.5" fill="#E11D48"/>
+  <text x="44" y="38.5" fill="#E11D48" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">03 · SKELETAL CUTOUT RUNTIME</text>
+
+  <!-- Title -->
+  <text x="28" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4">PuppetKit 2D</text>
+
+  <!-- Top-Right Animated Studio Badge -->
+  <rect x="512" y="24" width="48" height="48" rx="12" fill="rgba(225, 29, 72, 0.10)" stroke="#E11D48" stroke-width="1" stroke-opacity="0.45"/>
+  <g transform="translate(536, 48)">
+    <circle cx="0" cy="-10" r="3" fill="#E11D48"/><g><animateTransform attributeName="transform" type="rotate" values="-18 0 -10; 18 0 -10; -18 0 -10" dur="3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1"/><line x1="0" y1="-10" x2="5" y2="1" stroke="#E11D48" stroke-width="1.6"/><circle cx="5" cy="1" r="2.6" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.5"/><line x1="5" y1="1" x2="-2" y2="11" stroke="#E11D48" stroke-width="1.6"/><circle cx="-2" cy="11" r="2.5" fill="#E11D48"/></g>
+  </g>
+
+  <!-- Description -->
+  <text x="28" y="115" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Modular 2D polygon-masked cutout puppet runtime featuring</text>
+  <text x="28" y="136" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">hierarchical joint pivots, gaze &amp; reusable walk cycles.</text>
+
+  <!-- Tech Stack Pills -->
+  <rect x="28" y="168" width="88" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="72.0" y="183.5" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">TypeScript</text>
+  <rect x="124" y="168" width="74" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="161.0" y="183.5" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">Three.js</text>
+  <rect x="206" y="168" width="81" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="246.5" y="183.5" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">Mesh Mask</text>
+  <rect x="295" y="168" width="81" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="335.5" y="183.5" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">IK Pivots</text>
+
+  <!-- Subtle Repo Arrow -->
+  <text x="550" y="185" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">↗</text>
+</svg>

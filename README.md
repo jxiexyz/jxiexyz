@@ -1,37 +1,57 @@
 <div align="center">
+  <a href="https://jxie.online">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Queue (@jxiexyz) — Procedural Animator & 3D Pipeline Engineer" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=9945FF&center=true&vCenter=true&width=435&lines=yaelah;Web3+Creator" alt="Typing SVG" />
+<p align="center">
+  <a href="https://jxie.online"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Portfolio — jxie.online" src="./assets/btn-portfolio-dark.svg" height="34" /></picture></a>&nbsp;&nbsp;<a href="https://x.com/chiquast"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" /><img alt="X — @chiquast" src="./assets/btn-x-dark.svg" height="34" /></picture></a>&nbsp;&nbsp;<a href="https://t.me/airdropjets"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-telegram-light.svg" /><img alt="Telegram" src="./assets/btn-telegram-dark.svg" height="34" /></picture></a>
+</p>
 
 <br/>
 
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-000000?style=for-the-badge&logo=deno&logoColor=white)
+### Selected Engines &amp; Showreel Toolkits
 
-</div>
+<p align="center">
+  <a href="https://github.com/jxiexyz/pov3d"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pov3d-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pov3d-light.svg" /><img alt="POV3D — 3D Cel-Shaded POV Engine" src="./assets/card-pov3d-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/jxiexyz/Stickman"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stickman-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-stickman-light.svg" /><img alt="Stickman 3D Kit — 2.5D Storytelling Engine" src="./assets/card-stickman-dark.svg" width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/jxiexyz/myvideoskills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-puppetkit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-puppetkit-light.svg" /><img alt="PuppetKit 2D — Cutout Skeletal Runtime" src="./assets/card-puppetkit-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/jxiexyz/azura-sundown"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-azura-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-azura-light.svg" /><img alt="Azura Sundown — Procedural 3D Open World" src="./assets/card-azura-dark.svg" width="49%" /></picture></a>
+</p>
 
----
+<br/>
 
-### What I ship
-
-- Decentralized apps on Solana
-- AI agents with onchain identity
-- Tools for DeFi, auctions, and trading automation
-
----
-
-### Links
-
-[![X](https://img.shields.io/badge/@chiquast-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/chiquast)
-[![Website](https://img.shields.io/badge/jxie.online-9945FF?style=for-the-badge&logo=safari&logoColor=white)](https://jxie.online)
-
----
+### Production Architecture
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+    <img alt="4-Stage Procedural Animation & Render Pipeline" src="./assets/pipeline-dark.svg" width="100%" />
+  </picture>
+</div>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jxiexyz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9945FF&icon_color=9945FF)
+<br/>
 
+### Studio Stack &amp; Infrastructure
+
+| Layer | Technologies &amp; Focus |
+| :--- | :--- |
+| **3D &amp; Shaders** | `Three.js` · `WebGL` · `GLSL` · `Cel / Inverted-Hull Ink` · `Barrel Fisheye & Bloom Post-FX` |
+| **Rigging &amp; Motion** | `2D Polygon Cutouts` · `2.5D Billboards` · `3D Articulated Rigs` · `Catmull-Rom Rails` · `24fps Lip-Sync` |
+| **Render &amp; Audio** | `Headless Chromium` · `Playwright` · `FFmpeg` · `Web Audio API` · `44.1kHz Procedural Synth SFX` |
+| **Systems &amp; Web3** | `TypeScript` · `Python` · `Rust` · `Go` · `Solana` — plus media &amp; onchain builds ([`mymuse`](https://github.com/jxiexyz/mymuse), [`corncreator`](https://github.com/jxiexyz/corncreator), [`3xtremes`](https://github.com/jxiexyz/3xtremes)) |
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Frame Perfect · Deterministic Motion · jxie.online" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </div>
